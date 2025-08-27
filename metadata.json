@@ -1,0 +1,5 @@
+{
+  "name": "CAT Exam AI Preparer",
+  "description": "An AI-powered platform to automatically parse CAT question paper PDFs and generate interactive, timed mock exams. Students can upload any paper, and the system extracts questions, passages, and figures to create a realistic test experience with automatic scoring.",
+  "requestFramePermissions": []
+}
